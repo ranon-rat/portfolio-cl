@@ -11,7 +11,9 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.12.0/styles/default.min.css">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.12.0/highlight.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.12.0/languages/go.min.js"></script>
-    <link rel="canonical" href="https://ranon-rat.work" />
+    {% block canonical %}
+    <link rel="canonical" href="https://ranon-rat.work/" />
+    {% endblock %}
 
     <script>hljs.highlightAll();</script>
     {% block stylesheet %}

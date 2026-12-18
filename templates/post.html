@@ -1,6 +1,10 @@
 {% extends "base.html" %}
 
 
+{% block canonical %}
+<link rel="canonical" href="https://ranon-rat.work/blog/posts/{{post.id}}.html" />
+{% endblock %}
+
 {% block metablocks %}
 <meta name="title" content="{{post.title}}" />
 <meta name="description" content="{{post.resume}}" />
@@ -8,7 +12,8 @@
 
 
 
-<meta property="og:type" content="website" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="ranon-rat" />
 <meta property="og:title" content="{{post.title}}" />
 <meta property="og:description" content="{{post.resume}}" />
 <meta property="og:image" content="{{post.image-url}}" />
@@ -17,7 +22,7 @@
 
 
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="post.title" />
+<meta name="twitter:title" content="{{post.title}}" />
 <meta name="twitter:description" content="{{post.resume}}" />
 <meta name="twitter:image" content="{{post.image-url}}" />
 
